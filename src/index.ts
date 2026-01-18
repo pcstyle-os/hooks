@@ -1,3 +1,5 @@
+"use client";
+
 /**
  * @pcstyle/hooks
  * Common React hooks for PCSTYLE applications
